@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You — A Birthday Letter</title>
+<meta name="description" content="A handwritten birthday letter, made just for her.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CUSTOM CURSOR (desktop only) -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- SCROLL PROGRESS BAR -->
+<div class="scroll-progress" aria-hidden="true">
+  <div class="scroll-progress-fill" id="scrollFill"></div>
+</div>
+
+<!-- RIBBON THREAD -->
+<!-- CHANGED: Removed gallery and voicenotes seals from the rail -->
+<div class="ribbon-rail" aria-hidden="true">
+  <div class="ribbon-line"></div>
+  <div class="ribbon-seal" data-seal="hero"><span></span></div>
+  <div class="ribbon-seal" data-seal="special"><span></span></div>
+  <div class="ribbon-seal" data-seal="admire"><span></span></div>
+  <div class="ribbon-seal" data-seal="words"><span></span></div>
+  <div class="ribbon-seal" data-seal="letter"><span></span></div>
+  <div class="ribbon-seal" data-seal="finale"><span></span></div>
+</div>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-seal">
+    <svg viewBox="0 0 120 120" class="loader-seal-svg">
+      <circle cx="60" cy="60" r="52" class="loader-seal-ring"/>
+      <text x="60" y="68" text-anchor="middle" class="loader-seal-letter">H</text>
+    </svg>
+  </div>
+  <p class="loader-text">opening a letter for you<span class="loader-dots"><span>.</span><span>.</span><span>.</span></span></p>
+</div>
+
+<main>
+
+<!-- ===== SECTION 1 — HERO ===== -->
+<section id="hero" class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
+
+  <div class="envelope" id="envelope" aria-hidden="true">
+    <div class="envelope-flap"></div>
+    <div class="envelope-body"></div>
+    <div class="envelope-seal">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34"/><text x="40" y="48" text-anchor="middle">H</text></svg>
+    </div>
+  </div>
+
+  <div class="hero-content" id="heroContent">
+    <p class="hero-eyebrow">a small letter for</p>
+    <h1 class="hero-name">Her Name</h1>
+    <p class="hero-script">happy birthday, beautiful</p>
+    <p class="hero-sub">Today is yours — a small corner of the internet to celebrate everything you are, and remind you why you matter more than you know.</p>
+
+    <button class="scroll-cue" id="scrollCue" aria-label="Scroll to read more">
+      <span>unfold the letter</span>
+      <svg viewBox="0 0 24 24" class="scroll-cue-arrow"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- ===== SECTION 2 — WHY YOU ARE SPECIAL ===== -->
+<section id="special" class="special">
+  <div class="section-head reveal">
+    <p class="section-eyebrow">chapter one</p>
+    <h2 class="section-title">Why You Are Special</h2>
+    <p class="section-kicker">A few of the countless reasons, written down before I forget any of them.</p>
+  </div>
+
+  <div class="reasons-grid">
+    <article class="reason-card reveal">
+      <span class="reason-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.2C0.3 8.3 2 4.5 5.8 4c2.2-.3 4.2.9 6.2 3.1C14 4.9 16 3.7 18.2 4c3.8.5 5.5 4.3 3.8 7.8C19.5 16.4 12 21 12 21z"/></svg>
+      </span>
+      <h3>Your Heart</h3>
+      <p>The way you care for people, even from afar, even when no one's watching. It's something rare, and it never goes unnoticed.</p>
+    </article>
+
+    <article class="reason-card reveal">
+      <span class="reason-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v4M12 19v4M4.2 4.2l2.9 2.9M16.9 16.9l2.9 2.9M1 12h4M19 12h4M4.2 19.8l2.9-2.9M16.9 7.1l2.9-2.9"/></svg>
+      </span>
+      <h3>Your Light</h3>
+      <p>There's a warmth in the way you talk, the way you write, the way you exist. Somehow, it reaches across any distance.</p>
+    </article>
+
+    <article class="reason-card reveal">
+      <span class="reason-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.2H22l-6 4.4 2.4 7.2L12 16.4 5.6 20.8 8 13.6 2 9.2h7.6z"/></svg>
+      </span>
+      <h3>Your Spark</h3>
+      <p>The way you light up over the smallest things — a song, a sunset, a bad pun — is one of my favorite things about you.</p>
+    </article>
+
+    <article class="reason-card reveal">
+      <span class="reason-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 012-2h13l-3.5 7L19 17H6a2 2 0 00-2 2z"/></svg>
+      </span>
+      <h3>Your Strength</h3>
+      <p>You carry hard things with a grace you don't even see in yourself. I'll keep reminding you, for as long as you'll let me.</p>
+    </article>
+
+    <article class="reason-card reveal">
+      <span class="reason-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 00-4 10.5V17h8v-3.5A6 6 0 0012 3z"/><path d="M10 21h4"/></svg>
+      </span>
+      <h3>Your Mind</h3>
+      <p>The way you think about the world — curious, sharp, always asking the right questions — never stops impressing me.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ===== SECTION 3 — THINGS I ADMIRE ===== -->
+<!-- CHANGED: Chapter label updated from "chapter three" to "chapter two" -->
+<section id="admire" class="admire">
+  <div class="section-head reveal">
+    <p class="section-eyebrow">chapter two</p>
+    <h2 class="section-title">Things I Admire About You</h2>
+    <p class="section-kicker">An incomplete list — there wasn't room for the rest.</p>
+  </div>
+
+  <ol class="admire-timeline">
+    <li class="admire-item reveal">
+      <div class="admire-marker">kindness</div>
+      <div class="admire-text">
+        <h3>Kindness</h3>
+        <p>You give people the benefit of the doubt before they've even asked for it.</p>
+      </div>
+    </li>
+    <li class="admire-item reveal">
+      <div class="admire-marker">smile</div>
+      <div class="admire-text">
+        <h3>Your Smile</h3>
+        <p>It's the kind that reaches your eyes first. Even through a photo, it changes everything.</p>
+      </div>
+    </li>
+    <li class="admire-item reveal">
+      <div class="admire-marker">spirit</div>
+      <div class="admire-text">
+        <h3>Your Spirit</h3>
+        <p>Funny without trying, warm without performing — entirely, refreshingly yourself.</p>
+      </div>
+    </li>
+    <li class="admire-item reveal">
+      <div class="admire-marker">strength</div>
+      <div class="admire-text">
+        <h3>Your Strength</h3>
+        <p>You've carried every hard day with more quiet strength than you give yourself credit for.</p>
+      </div>
+    </li>
+    <li class="admire-item reveal">
+      <div class="admire-marker">mind</div>
+      <div class="admire-text">
+        <h3>Your Intelligence</h3>
+        <p>You ask the questions most people are too afraid to ask, and you actually listen to the answers.</p>
+      </div>
+    </li>
+    <li class="admire-item reveal">
+      <div class="admire-marker">presence</div>
+      <div class="admire-text">
+        <h3>How You Show Up</h3>
+        <p>For everyone you love, every time, even from a distance — without keeping score.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ===== SECTION 4 — SPECIAL WORDS ===== -->
+<section id="words" class="words">
+  <div class="words-inner reveal">
+    <svg class="words-mark" viewBox="0 0 48 32" aria-hidden="true"><path d="M0 32V18.7C0 8.4 5.9 1.6 16.4 0l1.8 4.8C10.8 6.6 8 10 8 15.3h8V32H0zm24 0V18.7C24 8.4 29.9 1.6 40.4 0l1.8 4.8C34.8 6.6 32 10 32 15.3h8V32H24z"/></svg>
+    <p class="words-quote">If I could give you one gift this year, it would be the ability to see yourself the way I see you — even just for a moment.</p>
+    <p class="words-sign">— with love, always</p>
+  </div>
+</section>
+
+<!-- ===== SECTION 5 — BIRTHDAY LETTER ===== -->
+<section id="letter" class="letter">
+  <div class="letter-paper reveal">
+    <p class="letter-date">today</p>
+    <p class="letter-greeting">Dear you,</p>
+    <div class="letter-body">
+      <p>I started writing this a dozen different ways, and none of them said quite enough. So I'll just say it plainly: I'm so glad you were born.</p>
+      <p>We haven't shared a room or walked the same street. But somewhere along the way — through messages, through voice notes, through the quiet moments where I just found myself thinking about you — you became someone I care about more than I know how to say.</p>
+      <p>I admire the way you love people, even when loving isn't easy. I admire the way you carry hard things without making them anyone else's weight. I admire your kindness, your laugh, the way you make people feel seen even from miles away. You are rarer than you think, and more precious than you'll probably ever let yourself believe.</p>
+      <p>This year, I hope you give yourself the same gentleness you give everyone else. I hope you take the trip, eat the cake first, and let yourself be cared for — even from across whatever distance is between us — without second-guessing it.</p>
+      <p>Happy birthday. Here's to another year of being exactly, wonderfully you.</p>
+    </div>
+    <p class="letter-sign">always,</p>
+  </div>
+</section>
+
+<!-- ===== SECTION 6 — FINALE ===== -->
+<section id="finale" class="finale">
+  <div class="finale-particles" id="finaleParticles" aria-hidden="true"></div>
+  <div class="finale-content reveal">
+    <p class="finale-eyebrow">and so,</p>
+    <h2 class="finale-title">Happy Birthday</h2>
+    <p class="finale-sub">to the best person I know. I hope this year holds everything you deserve.</p>
+    <p class="finale-script">with love, always</p>
+  </div>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
